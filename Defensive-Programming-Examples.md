@@ -12,17 +12,18 @@ Ensures that passwords include at least one uppercase letter, one lowercase lett
 
 [Code](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/690ad6ab4eb739149763a9330294f79f38c7e66b/Capture/src/utils/validation.js#L9-L22)
 
-# Confirm Password Validation
-
-## Description:
-Verifies that the confirmation password matches the original password, preventing user mistakes during registration.
-
-[Code](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/690ad6ab4eb739149763a9330294f79f38c7e66b/Capture/src/utils/validation.js#L24-L38)
-
 # Username Validation
 
 ## Description:
 Enforces a 3–15 character username format that allows only letters, numbers, and underscores. This prevents issues with special characters or excessively long usernames.
+
+[Code](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/690ad6ab4eb739149763a9330294f79f38c7e66b/Capture/src/utils/validation.js#L24-L38)
+
+
+# Confirm Password Validation
+
+## Description:
+Verifies that the confirmation password matches the original password, preventing user mistakes during registration.
 
 [Code](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/690ad6ab4eb739149763a9330294f79f38c7e66b/Capture/src/utils/validation.js#L40-L46)
 
