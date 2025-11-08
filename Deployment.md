@@ -21,8 +21,8 @@ This page describes the Continuous Integration (CI) continuous Deployment (CD) p
 
 ## GitHub Actions Workflow
 
-- CI/CD workflow file: .github/workflows/android-cd.yml
-- Tests workflow file: .github/workflows/tests.yml
+- CI/CD workflow file: [android-cd.yml](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/main/.github/workflows/android-cicd.yml)
+- Tests workflow file: [tests.yml](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/main/.github/workflows/tests.yml)
 
 ## Uses the following actions:
 
