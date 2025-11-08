@@ -1,6 +1,6 @@
 # Deployment
 
-This page describes the continuous deployment (CD) process for our Android app. The deployment is automated such that every commit to the main branch triggers a build and release of the latest APK.
+This page describes the Continuous Integration (CI) continuous Deployment (CD) process for the app. The deployment is automated such that every commit to the main branch triggers a build and release of the latest APK. 
 
 # Deployment Workflow
 
@@ -26,13 +26,18 @@ This page describes the continuous deployment (CD) process for our Android app. 
 
 ## Uses the following actions:
 
-- actions/checkout@v3 – to checkout the repository
-- actions/setup-java@v3 – to set up the JDK for gradle
-- actions/upload-artifact@v4 – to attach the APK to the release
+- actions/checkout@v4: Checks out the repository.
+- actions/setup-java@v4: Sets up the JDK for Gradle.
+- actions/setup-node@v4: Sets up Node.js for React Native.
+- gradle/gradle-build-action@v3: Builds the Android app.
+- actions/create-release@v1: Creates the new snapshot GitHub Release.
+- actions/upload-release-asset@v1: Uploads the built .apk file to the release.
 
-# Releases:
+# Requirements:
 
-- [Deployment](https://github.com/CSCI-40500-Fall-2025/SWE-G2/releases/latest)
-- [Permalink to Deployment]()
-- [Live APK URL]()
+- [Deployment Area](https://github.com/CSCI-40500-Fall-2025/SWE-G2/deployments)
+- [Permalink to Deployment Workflow](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/main/.github/workflows/android-cicd.yml)
+- [live URL of your deployment](https://github.com/CSCI-40500-Fall-2025/SWE-G2/releases)
 - automatically updated with every commit to main.
+
+##Roadmap
