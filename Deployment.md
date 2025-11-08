@@ -40,4 +40,7 @@ This page describes the Continuous Integration (CI) continuous Deployment (CD) p
 - [live URL of your deployment](https://github.com/CSCI-40500-Fall-2025/SWE-G2/releases)
 - automatically updated with every commit to main.
 
-##Roadmap
+## Cross-Platform Roadmap
+
+- Current Status: This automated deployment pipeline is configured to build and release the Android (.apk) version.
+- Future Work: We might expand the CI/CD pipeline to include a parallel build job for the iOS app (.ipa) to automate its deployment.
