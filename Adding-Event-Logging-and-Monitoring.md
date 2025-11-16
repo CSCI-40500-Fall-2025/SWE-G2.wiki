@@ -1,4 +1,4 @@
-## ### ## **Logging Strategy**
+## Logging Strategy
 
 Multi-Level Logging Granularity
 Our project uses five distinct log levels to provide appropriate visibility across different scenarios:
@@ -36,12 +36,19 @@ https://github.com/CSCI-40500-Fall-2025/SWE-G2/actions/runs/19400030791/job/5550
 ## **Permalinks to logging statements in code**
 
 Camera Screen
+
 https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/cf177cf2c041fa7c5846770b28d0acf2617525c2/Capture/src/screens/CameraScreen.tsx
+
 Sign In Screen 
+
 https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/cf177cf2c041fa7c5846770b28d0acf2617525c2/Capture/src/components/SignIn.tsx
+
 Sign Up Screen
+
 https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/cf177cf2c041fa7c5846770b28d0acf2617525c2/Capture/src/components/SignUp.tsx
+
 Friends Screen
+
 https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/cf177cf2c041fa7c5846770b28d0acf2617525c2/Capture/src/screens/Friends.tsx
 
 ## **URL of your logging console. **
