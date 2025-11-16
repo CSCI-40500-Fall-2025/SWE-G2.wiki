@@ -1,4 +1,5 @@
 **Logging Strategy**
+
 Multi-Level Logging Granularity
 Our project uses five distinct log levels to provide appropriate visibility across different scenarios:
 
