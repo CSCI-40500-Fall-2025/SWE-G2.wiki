@@ -24,7 +24,7 @@ https://www.npmjs.com/package/react-native-logs
 
 We selected React Native Logs because it provides a simple, dependency-free solution specifically designed for React Native environments. Unlike Node.js-based loggers, it offers Winston-like functionality without Node.js dependencies. 
 
-**Logging Console: Sentry**
+## **Logging Console: Sentry**
 
 We chose Sentry as our logging console because it offers a free tier suitable for academic projects, provides real-time event monitoring, and features a specific React Native SDK with optimized performance and native crash reporting for both iOS and Android. As an open-source platform, it also provides the flexibility to self-host in the future if needed. Key benefits include its React Native-specific SDK with mobile-optimized performance, real-time visibility with immediate event tracking, detailed native crash reporting for both platforms, comprehensive error display with complete context including stack traces and breadcrumbs, and advanced tracking capabilities for user sessions, release monitoring, and performance metrics.
 
