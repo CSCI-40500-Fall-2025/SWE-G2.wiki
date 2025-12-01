@@ -13,14 +13,14 @@ How it works: Instead of relying on simple blacklist keywords, our system uses a
 - Threat
 - Toxicity
 
-This component significantly enhances the user experience by:
+This component enhances the user experience by:
 
-- Creating a Safe Environment: It proactively prevents harassment and bullying before it appears on the platform.
-- Immediate Feedback: Users receive instant feedback if their content violates community guidelines, educating them on acceptable behavior.
+- Creating a Safe Environment: It prevents harassment and bullying before it appears on the platform.
+- Immediate Feedback: Users receive feedback if their content violates community guidelines, educating them on behavior.
 - Reducing Human Workload: It automates the bulk of moderation, meaning we do not need a human team to review every single comment manually.
 
 ## 2. Integration Strategy
-We integrated the ML component directly into our Node.js/Express Backend rather than the client-side mobile app. This ensures security (users cannot bypass the check by modifying the app code) and consistency across platforms.
+We integrated the ML component directly into our Node.js/Express Backend rather than the client-side mobile app. This ensures security (users cannot bypass the check by modifying the app code).
 
 The Architecture:
 
