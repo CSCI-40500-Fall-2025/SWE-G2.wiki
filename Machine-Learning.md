@@ -3,8 +3,6 @@
 ## 1. Description of the Learning Component
 For the Capture application, we integrated a Machine Learning component focused on Automated Content Moderation. We utilized TensorFlow.js and the pre-trained Toxicity classifier model. 
 
-[Program](https://github.com/CSCI-40500-Fall-2025/SWE-G2/blob/a4958fb93370ed3de3ff61627cf8c23b520da11f/Capture/src/backend/src/mlServices.js)
-
 How it works: Instead of relying on simple blacklist keywords, our system uses a Deep Learning model that analyzes the sentiment and intent of text. When a user attempts to post a comment or reply, the text is passed through the model, which calculates the probability of the text falling into seven distinct categories:
 
 - Identity Attack
